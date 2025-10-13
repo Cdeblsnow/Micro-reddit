@@ -1,24 +1,11 @@
-# README
+# Micro-reddit
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+A small Rails application that allows you to create users, posts, and comments on user posts.
+This project contains only models — no controllers or views are included.
+To interact with the app, use the *Rails console*.
 
-Things you may want to cover:
 
-* Ruby version
 
-* System dependencies
+* Ruby 3.3.5
 
-* Configuration
 
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
